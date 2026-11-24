@@ -1,12 +1,11 @@
 <?php
     session_start();
-    require "connexion.php";
-    $sql_select_filiere = $conn ->prepare("SELECT * FROM filiere");
+    require_once __DIR__. "/connexion.php";
+    $sql_select_filiere = $conn -> prepare("SELECT * FROM filiere");
     $sql_select_filiere ->execute();
     $filieres = $sql_select_filiere -> fetchAll(PDO::FETCH_ASSOC);
 
-
-    $sql_select_niveau = $conn ->prepare("SELECT * FROM niveau");
+    $sql_select_niveau = $conn -> prepare("SELECT * FROM niveau");
     $sql_select_niveau ->execute();
     $niveau = $sql_select_niveau -> fetchAll(PDO::FETCH_ASSOC);
     
